@@ -1,0 +1,9 @@
+Requirement,Scenarios,Latest result
+REQ-01,U-01,Pass
+REQ-02,"U-06, U-07",Fail (D-01)
+REQ-03,"U-01, U-02, U-08",Pass
+REQ-04,"U-01, U-03, U-04",Pass
+REQ-05,"U-01, U-05",Fail (D-02)
+REQ-06,"U-06, U-07",Fail (D-01)
+REQ-07,"U-01, U-09",Pass
+REQ-08,U-09,Pass

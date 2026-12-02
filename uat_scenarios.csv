@@ -1,0 +1,10 @@
+ID,Scenario,Expected result,REQ,Sample result
+U-01,Happy path,URN shown,"01,03,04,05,07",Pass
+U-02,Invalid email format,Clear error and no OTP sent,03,Pass
+U-03,Wrong OTP 3 times,Blocked and retry later,04,Pass
+U-04,Expired OTP then resend,New OTP works,04,Pass
+U-05,Face match fails in dim light,Not submitted and retry help shown,05,Fail
+U-06,Submit at 31 Dec 23:59,Fee Rs 0 and Free label,"02,06",Fail
+U-07,Submit at 1 Jan 00:00,Rs 75 shown before submission,"02,06",Pass
+U-08,Email same as current,Clear message,03,Pass
+U-09,Check URN status and mail,Status and confirmation shown,"07,08",Pass
